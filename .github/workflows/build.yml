@@ -22,10 +22,8 @@ jobs:
           distribution: temurin
           cache: gradle
 
-      - name: Build JAR
-        run: |
-          chmod +x gradlew
-          ./gradlew clean build
+    - name: Build JAR
+  run: gradle clean build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
