@@ -36,8 +36,7 @@ public class HandSwitcherClient implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openGuiKey.wasPressed()) {
                 if (client.player != null && client.currentScreen == null) {
-                    client.setScreen(new HandSwitcherScreen());
-                }
+                    
             }
 
             while (swapHandsKey.wasPressed()) {
