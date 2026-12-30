@@ -1,0 +1,20 @@
+
+{
+  "schemaVersion": 1,
+  "id": "handswitcherplus",
+  "version": "${version}",
+  "name": "HandSwitcher Plus",
+  "description": "Quick hand swapping with customizable keybinds.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.example.handswitcher.HandSwitcherClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
